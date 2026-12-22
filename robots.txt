@@ -1,4 +1,5 @@
-User-agent: OAI-SearchBot
-Allow: /poopy/
+User-agent: *
+Allow: /
 
+Sitemap: https://alx-ryan.github.io/sitemap.xml
 Sitemap: https://alx-ryan.github.io/poopy/sitemap.xml
